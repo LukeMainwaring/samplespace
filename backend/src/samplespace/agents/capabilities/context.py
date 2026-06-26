@@ -1,3 +1,4 @@
+from collections.abc import Awaitable, Callable
 from dataclasses import dataclass
 
 from pydantic_ai import RunContext
@@ -38,5 +39,5 @@ class ContextCapability(AbstractCapability[AgentDeps]):
         ts.tool(set_song_context)
         return ts
 
-    def get_instructions(self) -> object:
+    def get_instructions(self) -> Callable[[RunContext[AgentDeps]], Awaitable[str]]:
         return _inject_song_context

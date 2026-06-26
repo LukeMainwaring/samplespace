@@ -35,7 +35,10 @@
         "noConsole": "off",
 
         /* Needs more work to fix */
-        "noArrayIndexKey": "off"
+        "noArrayIndexKey": "off",
+
+        /* Too many false positives */
+        "noUnnecessaryConditions": "off"
       },
       "style": {
         /* Allowing magic numbers */
@@ -43,10 +46,6 @@
 
         /* Needs more work to fix */
         "noNestedTernary": "off"
-      },
-      "nursery": {
-        /* Too many false positives */
-        "noUnnecessaryConditions": "off"
       },
       "complexity": {
         /* Needs more work to fix */
