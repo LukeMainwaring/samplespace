@@ -1,3 +1,4 @@
+from collections.abc import Awaitable, Callable
 from dataclasses import dataclass
 
 from pydantic_ai import RunContext
@@ -28,5 +29,5 @@ class PairingCapability(AbstractCapability[AgentDeps]):
         ts.tool(show_preferences)
         return ts
 
-    def get_instructions(self) -> object:
+    def get_instructions(self) -> Callable[[RunContext[AgentDeps]], Awaitable[str]]:
         return _inject_preferences

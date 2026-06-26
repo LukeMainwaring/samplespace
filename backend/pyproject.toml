@@ -9,20 +9,20 @@ description = "Multi-modal AI-powered tool for music producers to discover and m
 readme = "../README.md"
 requires-python = ">=3.13,<3.14"
 dependencies = [
-  "alembic>=1.18.4",
+  "alembic>=1.18.5",
   "asyncpg>=0.31.0",
-  "fastapi[standard]>=0.136.3",
+  "fastapi[standard]>=0.138.1",
   "librosa>=0.11.0",
-  "matplotlib>=3.10.9",
+  "matplotlib>=3.11.0",
   "pgvector>=0.4.2",
   "psycopg[binary,pool]>=3.3.4",
-  "pydantic-ai>=1.106.0",
+  "pydantic-ai>=2.0.0",
   "pydantic>=2.13.4",
   "scikit-learn>=1.9.0",
-  "sqlalchemy[asyncio,mypy]>=2.0.50",
-  "torch>=2.12.0",
+  "sqlalchemy[asyncio,mypy]>=2.0.51",
+  "torch>=2.12.1",
   "torchaudio>=2.11.0",
-  "transformers>=5.10.2",
+  "transformers>=5.12.1",
   "uvicorn>=0.49.0",
 ]
 
@@ -30,9 +30,9 @@ dependencies = [
 dev = [
   "mypy>=2.1.0",
   "pre-commit>=4.6.0",
-  "pydantic-evals>=1.106.0",
-  "pytest>=9.0.3",
-  "ruff>=0.15.16",
+  "pydantic-evals>=2.0.0",
+  "pytest>=9.1.1",
+  "ruff>=0.15.20",
   "tensorboard>=2.20.0",
 ]
 
